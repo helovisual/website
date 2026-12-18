@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cv.pdf
+
+Sitemap: https://helovisual.com/sitemap.xml
